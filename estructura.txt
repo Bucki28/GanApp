@@ -1,0 +1,63 @@
+GanApp/
+│
+├─ lib/
+│   ├─ main.dart
+│   │
+│   ├─ models/
+│   │    ├─ compra.dart
+│   │    ├─ compra_categoria.dart
+│   │    ├─ ganado.dart
+│   │    ├─ peso_control.dart
+│   │    ├─ venta.dart
+│   │    ├─ venta_item.dart
+│   │    ├─ movimiento_contable.dart
+│   │
+│   ├─ providers/
+│   │    ├─ compras_provider.dart
+│   │    ├─ ganado_provider.dart
+│   │    ├─ ventas_provider.dart
+│   │    ├─ contabilidad_provider.dart
+│   │
+│   ├─ screens/
+│   │    ├─ home_screen.dart
+│   │    │
+│   │    ├─ compras/
+│   │    │    ├─ compras_list_screen.dart
+│   │    │    ├─ compra_detail_screen.dart
+│   │    │    ├─ nueva_compra_screen.dart
+│   │    │
+│   │    ├─ ganado/
+│   │    │    ├─ inventario_screen.dart
+│   │    │    ├─ lote_detail_screen.dart
+│   │    │
+│   │    ├─ ventas/
+│   │    │    ├─ ventas_list_screen.dart
+│   │    │    ├─ nueva_venta_screen.dart
+│   │    │    ├─ venta_detail_screen.dart
+│   │    │
+│   │    ├─ contabilidad/
+│   │    │    ├─ movimientos_list_screen.dart
+│   │    │    ├─ nuevo_movimiento_screen.dart
+│   │
+│   ├─ utils/
+│   │    ├─ csv_helper.dart         // utilidades para carga/descarga masiva
+│   │    ├─ formatters.dart         // formatos de moneda, fecha, etc
+│   │
+│   ├─ constants/
+│   │    ├─ categorias.dart         // ML, HL, TO, VC...
+│   │    ├─ colors.dart
+│   │    ├─ strings.dart
+│   │
+│   ├─ widgets/
+│   │    ├─ custom_appbar.dart
+│   │    ├─ custom_drawer.dart
+│   │    ├─ rounded_button.dart
+│   │    ├─ ...otros widgets reutilizables
+│
+├─ assets/
+│   ├─ images/
+│   ├─ icons/
+│   ├─ ...
+│
+├─ pubspec.yaml
+└─ ...
